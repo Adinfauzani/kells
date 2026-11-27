@@ -1,28 +1,34 @@
 // IMPORTANT: Replace with your own domain address - it's used for SEO in meta tags and schema
-const baseURL = "https://demo.once-ui.com";
+const baseURL = process.env.appurl || "https://kellentertainment.com";
 
 // metadata for pages
 const meta = {
   home: {
     path: "/",
-    title: "Once UI for Next.js",
+    title: "KELL Entertainment — Creative Media & Entertainment",
     description:
-      "An open-source design system and component library for Next.js that emphasizes easy styling and accessibility in UI development.",
+      "KELL Entertainment is a creative media and entertainment studio producing podcasts, video series, and immersive digital experiences. Discover our productions, shows, and creative philosophy.",
     image: "/images/og/home.jpg",
-    canonical: "https://once-ui.com",
+    canonical: "https://kellentertainment.com",
     robots: "index,follow",
-    alternates: [{ href: "https://once-ui.com", hrefLang: "en" }],
+    alternates: [{ href: "https://kellentertainment.com", hrefLang: "en" }],
   },
-  // add more routes and reference them in page.tsx
 };
 
 // default schema data
 const schema = {
-  logo: "",
+  logo: "/trademarks/icon-dark.svg",
   type: "Organization",
-  name: "Once UI",
+  name: "KELL Entertainment",
   description: meta.home.description,
-  email: "lorant@once-ui.com",
+  email: "hello@kellentertainment.com",
+  url: "https://kellentertainment.com",
+  sameAs: [
+    "https://instagram.com/kellentertainment",
+    "https://youtube.com/@kellentertainment",
+    "https://tiktok.com/@kellentertainment",
+    "https://linkedin.com/company/kellentertainment",
+  ],
 };
 
 export { meta, schema, baseURL };
